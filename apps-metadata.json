@@ -1,0 +1,759 @@
+{
+  "updated": "2026-12-20",
+  "platform_count": 35,
+  "domain_count": 61,
+  "homepage": "https://kids-ai-blocker.web-tools-box.com/",
+  "platforms": [
+    {
+      "slug": "character-ai",
+      "name": "Character.AI",
+      "category": "companion",
+      "primary_domain": "character.ai",
+      "domains": [
+        "beta.character.ai",
+        "c.ai",
+        "character.ai",
+        "old.character.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ for open-ended chat (13+ account minimum; EEA/UK 16+)",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "Character AI: Chat, Talk, Text (17+)",
+      "known_loopholes": [
+        "Shortlink redirect domain c.ai often slips past manual router filters that only block character.ai.",
+        "Switching an iPhone or Android device off home Wi-Fi onto 5G cellular data bypasses router DNS blocks instantly.",
+        "Signing up with an older birth year on a secondary browser profile can delay automated age-assurance checks.",
+        "Opening shared character links inside Discord, iMessage, or TikTok in-app WebViews can bypass Safari-only rules."
+      ],
+      "parent_summary": "Character.AI is one of the highest-traffic AI character chat platforms among teens worldwide. Following global child-safety enforcement in 2025\u20132026, the platform restricted open-ended companion chat for accounts identified as under 18 and introduced Persona-based age checks. However, teens frequently attempt access via the short domain c.ai, alternate Google accounts, or mobile browsers.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/character-ai/"
+    },
+    {
+      "slug": "janitor-ai",
+      "name": "Janitor AI",
+      "category": "companion",
+      "primary_domain": "janitorai.com",
+      "domains": [
+        "janitorai.com",
+        "janitorai.io"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ Strictly Adult Roleplay Platform",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "Web-first platform (no official iOS App Store client; accessed via Safari/Chrome)",
+      "known_loopholes": [
+        "No mobile app installation is required \u2014 teens open janitorai.com directly inside Safari, Chrome, or an in-app WebView.",
+        "Because it runs in the browser, Apple Screen Time App Store download locks do nothing unless web domains are explicitly blocked.",
+        "Both janitorai.com and janitorai.io resolve actively; missing either domain leaves an alternate path open.",
+        "Using a browser with built-in DNS-over-HTTPS (DoH) or free proxy extensions circumvents basic ISP router URL filters."
+      ],
+      "parent_summary": "Janitor AI is an 18+ character roleplay hub built specifically for unmoderated user-created bots and custom third-party LLM API keys. While regional laws prompted k-ID age verification in the UK, Australia, and Brazil, users in many other regions encounter minimal friction in a standard mobile web browser\u2014making network-level and device-level domain blocking essential for households with minors.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/janitor-ai/"
+    },
+    {
+      "slug": "polybuzz",
+      "name": "PolyBuzz (formerly Poly.AI)",
+      "category": "companion",
+      "primary_domain": "polybuzz.ai",
+      "domains": [
+        "polyai.ai",
+        "polybuzz.ai",
+        "polybuzz.com"
+      ],
+      "priority_25": true,
+      "age_rating": "17+ / 18+ Mature Roleplay",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "PolyBuzz (formerly Poly.AI) \u2014 subject to periodic regional store removals",
+      "known_loopholes": [
+        "Rebranded from Poly.AI to PolyBuzz: older parental blocklists only list polyai.ai and completely miss polybuzz.ai and polybuzz.com.",
+        "Even when the mobile app is removed from an app store or restricted by Family Sharing, teens switch immediately to the polybuzz.ai web app.",
+        "Voice-enabled character chats and anime-style feeds run smoothly inside mobile Chrome and Safari over 5G cellular data."
+      ],
+      "parent_summary": "PolyBuzz\u2014formerly marketed as Poly.AI by Cloud Whale Interactive\u2014is one of the fastest-growing AI character chat apps among middle and high schoolers. Because the service migrated branding from polyai.ai to polybuzz.ai and polybuzz.com, outdated router blacklists frequently fail to block the active web portal.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/polybuzz/"
+    },
+    {
+      "slug": "spicychat",
+      "name": "SpicyChat AI",
+      "category": "companion",
+      "primary_domain": "spicychat.ai",
+      "domains": [
+        "spicychat.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ Unfiltered Roleplay Platform",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "Primarily web-based (browser PWA / mobile web)",
+      "known_loopholes": [
+        "Operates as a Progressive Web App (PWA): teens can tap 'Add to Home Screen' in Safari/Chrome so it looks like a normal app without touching the App Store.",
+        "Default 'Limit Adult Websites' filters on routers and iOS sometimes miss newer .ai roleplay domains.",
+        "Switching off Wi-Fi to mobile data immediately bypasses home router rules."
+      ],
+      "parent_summary": "SpicyChat AI is a web-first, 18+ AI character platform explicitly designed around unrestricted roleplay conversations. Because it does not depend on Apple App Store approval to run, standard app-download locks cannot stop a teen from opening spicychat.ai in a mobile browser or saving it as a home-screen web shortcut.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/spicychat/"
+    },
+    {
+      "slug": "crushon-ai",
+      "name": "CrushOn.AI",
+      "category": "companion",
+      "primary_domain": "crushon.ai",
+      "domains": [
+        "crushon.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ Unfiltered AI Character Chat",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "Web app + companion mobile builds",
+      "known_loopholes": [
+        "Accessible instantly via Google sign-in inside any mobile browser without downloading an app.",
+        "Frequently promoted on TikTok and Discord servers as an 'unfiltered alternative' when Character.AI restricts minors.",
+        "Links clicked inside Discord or Instagram DMs open inside embedded WebViews that can dodge Safari-specific restrictions."
+      ],
+      "parent_summary": "CrushOn.AI markets itself directly as an unrestricted character chat alternative for users frustrated by moderation filters on mainstream platforms. Because it supports instant web sign-in and requires zero app-store approval to access via mobile Safari or Chrome, parents need explicit domain-level blocking.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/crushon-ai/"
+    },
+    {
+      "slug": "chai-app",
+      "name": "Chai",
+      "category": "companion",
+      "primary_domain": "chai-research.com",
+      "domains": [
+        "chai-ai.com",
+        "chai-research.com",
+        "chai.ml",
+        "web.chai-research.com"
+      ],
+      "priority_25": true,
+      "age_rating": "17+ Mature (App Store & Google Play)",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "CHAI: Chat AI Platform (17+)",
+      "known_loopholes": [
+        "Uses multiple domain properties (chai-research.com, chai.ml, chai-ai.com, and web.chai-research.com) \u2014 blocking only one leaves others live.",
+        "Teens who previously installed the Chai app can reinstall it from 'Purchased / Not on this iPhone' if App Store re-downloads are not restricted.",
+        "Mobile app traffic switches seamlessly to 5G cellular when home Wi-Fi blocks its API endpoints."
+      ],
+      "parent_summary": "Chai (operated by Chai Research) is one of the longest-running mobile AI character chat apps, heavily used by teens on iOS and Android. Unlike single-domain startups, Chai spans several active domains\u2014including chai-research.com, chai.ml, and chai-ai.com\u2014so incomplete blocklists frequently leave either the web portal or mobile backend reachable.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/chai-app/"
+    },
+    {
+      "slug": "talkie-ai",
+      "name": "Talkie",
+      "category": "companion",
+      "primary_domain": "talkie-ai.com",
+      "domains": [
+        "talkie-ai.com",
+        "talkielab.com"
+      ],
+      "priority_25": true,
+      "age_rating": "12+ to 17+ (varies by store/region; user-generated voice & persona cards)",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Talkie: Soulful AI / Talkie Lab (MiniMax)",
+      "known_loopholes": [
+        "Many parents accidentally block talkie.ai instead of talkie-ai.com \u2014 talkie.ai is an unrelated medical receptionist software company!",
+        "Companion portal talkielab.com provides an additional web entry point if only talkie-ai.com is blocked.",
+        "Because Talkie is often rated lower in certain regional app stores, standard 17+ store blocks may fail to hide it automatically."
+      ],
+      "parent_summary": "Talkie (developed by MiniMax) combines voice-cloned AI character conversations with collectible persona cards and heavy short-video advertising aimed at younger audiences. A major technical trap for parents is domain confusion: the consumer AI chat platform runs on talkie-ai.com and talkielab.com\u2014not talkie.ai, which belongs to an unrelated healthcare scheduling vendor.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/talkie-ai/"
+    },
+    {
+      "slug": "dopple-ai",
+      "name": "Dopple.AI",
+      "category": "companion",
+      "primary_domain": "dopple.ai",
+      "domains": [
+        "dopple.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "17+ / 18+ Unfiltered Character Chat",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Dopple.AI (mobile app + full browser portal)",
+      "known_loopholes": [
+        "Offers full browser chat at dopple.ai with zero app installation required.",
+        "Frequently recommended in teen forums as a free no-filter replacement when Character.AI locks minor accounts.",
+        "Voice replies and character feeds load through standard HTTPS web connections that pass basic router keyword filters."
+      ],
+      "parent_summary": "Dopple.AI is a high-traffic AI character platform promoted for unrestricted roleplay and custom persona sharing across web, iOS, and Android. Its seamless browser interface means simply deleting the phone app does not stop access unless dopple.ai is blocked at the DNS and device level.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/dopple-ai/"
+    },
+    {
+      "slug": "sakura-fm",
+      "name": "Sakura.fm",
+      "category": "companion",
+      "primary_domain": "sakura.fm",
+      "domains": [
+        "sakura.fm"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ Character Roleplay Hub",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Sakura AI Chat + full web portal at sakura.fm",
+      "known_loopholes": [
+        "Unusual .fm top-level domain often slips past parents or basic filters looking only for .ai or .com chatbot sites.",
+        "Accessible directly in mobile Safari/Chrome without downloading the native app.",
+        "Supports quick Google/Discord OAuth sign-in, making new account creation take under 15 seconds."
+      ],
+      "parent_summary": "Sakura.fm is a popular anime-styled AI character chat service known for permissive roleplay settings and community-shared personas. Because it uses a .fm domain rather than .ai, automated keyword filters and many standard parental-control category databases overlook it.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/sakura-fm/"
+    },
+    {
+      "slug": "chub-ai",
+      "name": "Chub AI",
+      "category": "companion",
+      "primary_domain": "chub.ai",
+      "domains": [
+        "chub.ai",
+        "venus.chub.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ Unmoderated Character Card & Chat Hub",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "Web-only (no official App Store or Play Store app)",
+      "known_loopholes": [
+        "Runs both a character repository at chub.ai and an active web chat interface at venus.chub.ai.",
+        "Tech-savvy teens download character cards from chub.ai and load them into local or web frontends.",
+        "Purely browser-based, so App Store restrictions have zero effect."
+      ],
+      "parent_summary": "Chub AI (and its chat interface Venus Chub at venus.chub.ai) is a major 18+ character-card repository and unmoderated web chat platform. It has no official mobile app, meaning all teen traffic happens in standard browsers and can only be stopped via DNS, router, or on-device web filters.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/chub-ai/"
+    },
+    {
+      "slug": "joyland-ai",
+      "name": "Joyland.ai",
+      "category": "companion",
+      "primary_domain": "joyland.ai",
+      "domains": [
+        "joyland.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "17+ / 18+ Anime Companion & Roleplay",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Joyland AI mobile app + instant browser web app",
+      "known_loopholes": [
+        "Offers guest trial messages directly in the browser without creating an account first.",
+        "Frequently escapes generic router 'Adult' category filters because it brands itself as anime entertainment.",
+        "Works over 5G mobile browsers the moment home Wi-Fi is toggled off."
+      ],
+      "parent_summary": "Joyland.ai is an anime-inspired AI companion and interactive story platform featuring text chat, character creation, and image generation. Because visitors can begin chatting directly in a mobile browser with minimal friction, explicit domain blocking is required.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/joyland-ai/"
+    },
+    {
+      "slug": "yodayo-moescape",
+      "name": "Yodayo / Moescape",
+      "category": "companion",
+      "primary_domain": "yodayo.com",
+      "domains": [
+        "moescape.ai",
+        "yodayo.com"
+      ],
+      "priority_25": true,
+      "age_rating": "17+ / 18+ Anime Art & Tavern AI Chat",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Moescape AI / Yodayo mobile clients + web tavern",
+      "known_loopholes": [
+        "Operates across two separate brands and domains: yodayo.com and moescape.ai. Blocking only one leaves the sibling portal open.",
+        "Combines AI image generation with 'Tavern' character chat inside a single mobile browser tab.",
+        "Dual branding causes older school and family filter lists to miss moescape.ai completely."
+      ],
+      "parent_summary": "Yodayo and its companion brand Moescape (moescape.ai) combine anime-style generative art tools with an interactive 'Tavern' AI character chat hub. Because the ecosystem operates under two distinct domains, parents who block only yodayo.com frequently overlook moescape.ai.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/yodayo-moescape/"
+    },
+    {
+      "slug": "candy-ai",
+      "name": "Candy.ai",
+      "category": "companion",
+      "primary_domain": "candy.ai",
+      "domains": [
+        "candy.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ Virtual Companion & Voice/Image Chat",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "Web-only platform (aggressive social media ad funnels)",
+      "known_loopholes": [
+        "Heavily advertised across social media feeds and web banners; clicking an ad opens candy.ai directly inside an in-app browser.",
+        "No app store download needed, bypassing Apple Ask to Buy and Google Play parental locks.",
+        "Generic 'AI' filters often lag behind newly advertised companion domains."
+      ],
+      "parent_summary": "Candy.ai is an 18+ browser-based virtual companion service offering customizable AI personas, generated voice messages, and synthetic photos. Because it operates strictly in the web browser and advertises heavily across social platforms, explicit DNS and device-level domain blocking is critical.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/candy-ai/"
+    },
+    {
+      "slug": "kindroid",
+      "name": "Kindroid",
+      "category": "roleplay",
+      "primary_domain": "kindroid.ai",
+      "domains": [
+        "kindroid.ai",
+        "kindroid.org"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ Persistent-Memory AI Companion",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Kindroid AI (17+ on iOS/Android) + full web app",
+      "known_loopholes": [
+        "Maintains both kindroid.ai and redirect/regional domain kindroid.org.",
+        "Full web chat and voice-call features work in Safari/Chrome even if the iOS app is deleted.",
+        "Persistent memory and proactive notifications are designed to create intense daily emotional engagement."
+      ],
+      "parent_summary": "Kindroid is an 18+ customizable AI companion platform featuring long-term conversational memory, real-time voice calls, and generated character imagery. Because it runs identically on the web and in mobile apps, parents must block both kindroid.ai and kindroid.org alongside removing the app.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/kindroid/"
+    },
+    {
+      "slug": "nomi-ai",
+      "name": "Nomi.ai",
+      "category": "roleplay",
+      "primary_domain": "nomi.ai",
+      "domains": [
+        "beta.nomi.ai",
+        "nomi.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ Emotional AI Companion Platform",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Nomi.ai (17+ app) + web portal at beta.nomi.ai",
+      "known_loopholes": [
+        "The live web chat application runs on the subdomain beta.nomi.ai \u2014 routers that only match exact strings may miss it if you only enter www.nomi.ai.",
+        "Supports instant Google/Apple account login inside a mobile browser.",
+        "Unrestricted emotional bonding roleplay works seamlessly over cellular data."
+      ],
+      "parent_summary": "Nomi.ai is an 18+ AI companion platform centered on emotionally responsive virtual relationships, group AI chats, and persistent long-term memory. Its web client lives on beta.nomi.ai, making apex-level DNS blocking essential.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/nomi-ai/"
+    },
+    {
+      "slug": "replika",
+      "name": "Replika",
+      "category": "roleplay",
+      "primary_domain": "replika.com",
+      "domains": [
+        "my.replika.com",
+        "replika.ai",
+        "replika.com"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ (Terms of Service) / 17+ App Stores",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Replika: My AI Friend (17+)",
+      "known_loopholes": [
+        "Active web chat runs on my.replika.com while legacy links still use replika.ai.",
+        "3D avatar chat runs in desktop and mobile web browsers even when the phone app is deleted.",
+        "Push notifications and emotional check-in prompts encourage heavy daily screen dependency."
+      ],
+      "parent_summary": "Replika is one of the most widely recognized AI companion apps globally, offering 3D avatars, voice calls, and simulated relationship tiers. Because Replika operates across replika.com, my.replika.com, and legacy domain replika.ai, all three hostnames should be blocked together.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/replika/"
+    },
+    {
+      "slug": "botify-ai",
+      "name": "Botify AI",
+      "category": "roleplay",
+      "primary_domain": "botify.ai",
+      "domains": [
+        "botify.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "17+ App Store / 18+ Companion Personas",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Botify AI: Character Chat (17+)",
+      "known_loopholes": [
+        "Provides both mobile apps and a browser chat experience at botify.ai.",
+        "Heavy short-form video advertising drives teens straight to web sign-up links inside social apps."
+      ],
+      "parent_summary": "Botify AI lets users chat with fictional, celebrity-inspired, and custom-created AI characters with generated imagery. Blocking botify.ai at the DNS level alongside App Store rating limits closes both mobile and browser paths.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/botify-ai/"
+    },
+    {
+      "slug": "linky-ai",
+      "name": "Linky AI",
+      "category": "roleplay",
+      "primary_domain": "linke.ai",
+      "domains": [
+        "linke.ai",
+        "linky.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "12+ / 17+ (varies by store; character roleplay & card gacha)",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Linky AI: Chat, Play, Connect",
+      "known_loopholes": [
+        "Official web infrastructure runs on linke.ai (spelled with an 'e') as well as linky.ai \u2014 parents typing only linky.ai miss the primary site!",
+        "Lower app-store age ratings in some regions let it bypass basic 17+ parental filters."
+      ],
+      "parent_summary": "Linky AI is a fast-growing character roleplay and virtual social app popular with younger teens. A common blocking mistake is entering only linky.ai\u2014the official site and backend run primarily on linke.ai, so both domains must be blocked.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/linky-ai/"
+    },
+    {
+      "slug": "dippy-ai",
+      "name": "Dippy AI",
+      "category": "roleplay",
+      "primary_domain": "dippy.ai",
+      "domains": [
+        "dippy.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "17+ AI Character Companion",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Dippy \u2014 AI Characters & Friends (17+)",
+      "known_loopholes": [
+        "Supports web access at dippy.ai in addition to iOS and Android apps.",
+        "Markets persistent 'always-available' AI friend personas that mimic human texting apps."
+      ],
+      "parent_summary": "Dippy AI is an AI character companion app designed to feel like an always-online friend inside a familiar messaging interface. Blocking dippy.ai at the DNS layer while capping mobile App Store age ratings stops both browser and app usage.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/dippy-ai/"
+    },
+    {
+      "slug": "emochi-flowgpt",
+      "name": "Emochi & FlowGPT",
+      "category": "roleplay",
+      "primary_domain": "flowgpt.com",
+      "domains": [
+        "emochi.ai",
+        "emochi.com",
+        "flowgpt.com"
+      ],
+      "priority_25": true,
+      "age_rating": "17+ / 18+ Community Chatbot & Anime Character Hub",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Emochi: Chat with AI Characters + FlowGPT web portal",
+      "known_loopholes": [
+        "Emochi is built on the FlowGPT ecosystem \u2014 blocking only emochi.com leaves thousands of identical community bots live on flowgpt.com.",
+        "Operates across emochi.ai, emochi.com, and flowgpt.com simultaneously.",
+        "FlowGPT is frequently disguised as a 'prompt productivity site,' so school/family filters rarely block it by default."
+      ],
+      "parent_summary": "Emochi is a mobile-focused anime character chat app connected to the FlowGPT community chatbot platform. Because FlowGPT also hosts coding and writing prompts, many generic web filters classify it as a productivity tool\u2014allowing teens to reach unrestricted character bots unless all three domains are explicitly blocked.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/emochi-flowgpt/"
+    },
+    {
+      "slug": "ai-dungeon",
+      "name": "AI Dungeon",
+      "category": "roleplay",
+      "primary_domain": "aidungeon.com",
+      "domains": [
+        "aidungeon.com",
+        "play.aidungeon.com"
+      ],
+      "priority_25": false,
+      "age_rating": "17+ Mature Text Adventure & Roleplay",
+      "web_no_app": true,
+      "bypass_risk": "Moderate",
+      "ios_app_store": "AI Dungeon (17+) + browser client at play.aidungeon.com",
+      "known_loopholes": [
+        "The live game engine runs on play.aidungeon.com \u2014 entering only www.aidungeon.com on basic routers leaves the game subdomain open.",
+        "Runs smoothly inside Chromebook and school browser tabs because it is text-only and lightweight."
+      ],
+      "parent_summary": "AI Dungeon is an open-ended generative text adventure and roleplay platform where players steer stories freely with large language models. While it includes safety rating toggles, open-ended community scenarios and mature themes lead many parents to restrict it on teen devices.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/ai-dungeon/"
+    },
+    {
+      "slug": "novelai",
+      "name": "NovelAI",
+      "category": "roleplay",
+      "primary_domain": "novelai.net",
+      "domains": [
+        "novelai.net"
+      ],
+      "priority_25": false,
+      "age_rating": "18+ Unfiltered AI Story & Anime Image Studio",
+      "web_no_app": true,
+      "bypass_risk": "Moderate",
+      "ios_app_store": "Web-only platform (browser-based story & image generator)",
+      "known_loopholes": [
+        "Uses a .net domain and positions itself as a creative writing assistant, dodging many default router category lists.",
+        "Runs completely in the browser with no app-store footprint."
+      ],
+      "parent_summary": "NovelAI is a browser-based AI storytelling and anime image generation platform known for minimal content filtering on private user sessions. Because it runs strictly via novelai.net, network-level DNS blocking and on-device web filtering are the right controls.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/novelai/"
+    },
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT (OpenAI)",
+      "category": "homework",
+      "primary_domain": "chatgpt.com",
+      "domains": [
+        "chat.openai.com",
+        "chatgpt.com",
+        "openai.com"
+      ],
+      "priority_25": true,
+      "age_rating": "13+ (with parental consent under 18)",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "ChatGPT (12+)",
+      "known_loopholes": [
+        "Allows logged-out guest chat directly at chatgpt.com \u2014 no account or login is required.",
+        "Legacy URL chat.openai.com still redirects and must be blocked alongside chatgpt.com.",
+        "Custom GPTs and voice mode can be used for unmonitored roleplay or instant homework completion.",
+        "Third-party wrapper sites and Poe/Duck.ai mirror OpenAI models if only chatgpt.com is blocked."
+      ],
+      "parent_summary": "ChatGPT is the world's most popular general-purpose AI assistant. While many families allow supervised study use, parents frequently block ChatGPT during homework hours, exam preparation, or late-night screen curfews\u2014especially because logged-out guest chat works in seconds on any browser.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/chatgpt/"
+    },
+    {
+      "slug": "grok",
+      "name": "Grok (xAI)",
+      "category": "homework",
+      "primary_domain": "grok.com",
+      "domains": [
+        "grok.com",
+        "x.ai"
+      ],
+      "priority_25": true,
+      "age_rating": "17+ / Mature (Permissive chatbot & image generation)",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "Grok (standalone app) + built directly inside X (formerly Twitter)",
+      "known_loopholes": [
+        "Even if you block grok.com and x.ai, teens who have the X (Twitter) app installed can still tap the Grok tab inside X!",
+        "Standalone grok.com and x.ai run independently of X on desktop and mobile browsers.",
+        "Grok includes permissive conversational modes and fast image generation compared to stricter homework LLMs."
+      ],
+      "parent_summary": "Grok (built by xAI) is widely sought by teens for its permissive conversational style and integrated image generator. Crucially, blocking grok.com and x.ai stops the standalone website and app, but if your child uses X (x.com), Grok remains accessible inside the X interface unless X itself is restricted.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/grok/"
+    },
+    {
+      "slug": "claude",
+      "name": "Claude (Anthropic)",
+      "category": "homework",
+      "primary_domain": "claude.ai",
+      "domains": [
+        "anthropic.com",
+        "claude.ai"
+      ],
+      "priority_25": false,
+      "age_rating": "18+ (Terms of Service)",
+      "web_no_app": true,
+      "bypass_risk": "Moderate",
+      "ios_app_store": "Claude by Anthropic",
+      "known_loopholes": [
+        "Frequently used by high schoolers for full essay drafting and coding assignments when ChatGPT is blocked.",
+        "Accessible via third-party aggregators like poe.com and duck.ai even when claude.ai is blocked."
+      ],
+      "parent_summary": "Claude is Anthropic's flagship AI assistant, widely used for long-form writing, essay analysis, and coding. Although Claude maintains stricter safety guardrails than unmoderated companion bots, its Terms require users to be 18+ and many parents block it during independent study hours.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/claude/"
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "category": "homework",
+      "primary_domain": "deepseek.com",
+      "domains": [
+        "chat.deepseek.com",
+        "deepseek.com"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ (Terms of Service) / 12+ App Stores",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "DeepSeek \u2014 AI Assistant",
+      "known_loopholes": [
+        "Became a top free fallback for students whose schools or parents blocked ChatGPT and Claude.",
+        "Web chat runs on chat.deepseek.com, which can stay reachable on basic routers if only www.deepseek.com is entered.",
+        "Many parents also restrict DeepSeek due to data-residency and teen privacy concerns."
+      ],
+      "parent_summary": "DeepSeek surged to the top of global app charts as a free reasoning and math/homework AI assistant. Parents commonly add deepseek.com and chat.deepseek.com to home blocklists both to curb automated homework shortcuts and to manage student data-privacy boundaries.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/deepseek/"
+    },
+    {
+      "slug": "perplexity",
+      "name": "Perplexity AI",
+      "category": "homework",
+      "primary_domain": "perplexity.ai",
+      "domains": [
+        "perplexity.ai"
+      ],
+      "priority_25": false,
+      "age_rating": "13+ (with parental consent under 18)",
+      "web_no_app": true,
+      "bypass_risk": "Moderate",
+      "ios_app_store": "Perplexity: Ask Anything",
+      "known_loopholes": [
+        "Requires zero sign-in to run AI-synthesized answers directly at perplexity.ai.",
+        "Often bypasses school and family chatbot filters because it presents itself as a search engine."
+      ],
+      "parent_summary": "Perplexity AI blends live web search with AI answer synthesis and requires no login for basic queries. While useful for supervised research, parents enforcing AI-free homework blocks include perplexity.ai alongside ChatGPT.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/perplexity/"
+    },
+    {
+      "slug": "gemini",
+      "name": "Google Gemini",
+      "category": "homework",
+      "primary_domain": "gemini.google.com",
+      "domains": [
+        "gemini.google.com"
+      ],
+      "priority_25": false,
+      "age_rating": "13+ (Family Link supervised options available)",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Google Gemini app + built into Android & Google Search",
+      "known_loopholes": [
+        "Blocking google.com breaks school classroom tools \u2014 you must target gemini.google.com specifically, NOT google.com!",
+        "On Android devices, Gemini can replace Google Assistant unless disabled inside Google Family Link.",
+        "Encrypted DNS (DoH) inside Chrome on Chromebooks can bypass home router blocks on gemini.google.com."
+      ],
+      "parent_summary": "Google Gemini is tightly integrated into Android phones, Chrome, and Google accounts. The critical networking rule for parents is precision: block ONLY gemini.google.com\u2014never google.com\u2014so Google Docs, Classroom, and Gmail continue working normally for schoolwork.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/gemini/"
+    },
+    {
+      "slug": "copilot",
+      "name": "Microsoft Copilot",
+      "category": "homework",
+      "primary_domain": "copilot.microsoft.com",
+      "domains": [
+        "copilot.microsoft.com"
+      ],
+      "priority_25": false,
+      "age_rating": "13+ (Microsoft Family Safety controls)",
+      "web_no_app": true,
+      "bypass_risk": "Moderate",
+      "ios_app_store": "Microsoft Copilot + built into Windows 11 & Edge sidebar",
+      "known_loopholes": [
+        "Pre-installed in the Microsoft Edge sidebar and Windows 11 taskbar, giving teens one-click AI access.",
+        "Blocking microsoft.com breaks Windows Updates and Xbox/Office 365 \u2014 block strictly copilot.microsoft.com."
+      ],
+      "parent_summary": "Microsoft Copilot is built directly into Windows 11, the Edge browser sidebar, and standalone mobile apps. Parents who want an AI-free study computer should block copilot.microsoft.com precisely without touching core microsoft.com domains.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/copilot/"
+    },
+    {
+      "slug": "meta-ai",
+      "name": "Meta AI",
+      "category": "homework",
+      "primary_domain": "meta.ai",
+      "domains": [
+        "meta.ai"
+      ],
+      "priority_25": false,
+      "age_rating": "13+ (embedded across Instagram, WhatsApp & Messenger)",
+      "web_no_app": true,
+      "bypass_risk": "High",
+      "ios_app_store": "Standalone Meta AI + built into Instagram, WhatsApp & Facebook Messenger",
+      "known_loopholes": [
+        "Blocking meta.ai stops the standalone website, but Meta AI characters also appear directly inside Instagram DMs and WhatsApp search bars.",
+        "Includes custom AI character studio bots inside Instagram that mimic companion chatbots."
+      ],
+      "parent_summary": "Meta AI operates both as a standalone web assistant at meta.ai and as an embedded chat feature inside Instagram, WhatsApp, and Messenger\u2014including user-created AI characters via AI Studio. Blocking meta.ai stops browser access, while social app limits are needed if teens use AI Studio inside Instagram.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/meta-ai/"
+    },
+    {
+      "slug": "poe",
+      "name": "Poe (Quora AI Aggregator)",
+      "category": "homework",
+      "primary_domain": "poe.com",
+      "domains": [
+        "poe.com"
+      ],
+      "priority_25": true,
+      "age_rating": "13+ / 17+ (hosts millions of user-made roleplay & LLM bots)",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "Poe \u2014 Fast AI Chat",
+      "known_loopholes": [
+        "The #1 single-domain loophole when parents block ChatGPT, Claude, and Character.AI: Poe hosts all those models PLUS millions of user-created roleplay bots under one roof!",
+        "Often missed by parents who only know mainstream AI brand names."
+      ],
+      "parent_summary": "Poe (operated by Quora) is a single-stop AI aggregator offering instant access to GPT, Claude, Gemini, image generators, and millions of community-created character roleplay bots. If a household blocks ChatGPT and Character.AI but forgets poe.com, teens immediately use Poe as a master backdoor.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/poe/"
+    },
+    {
+      "slug": "civitai",
+      "name": "Civitai",
+      "category": "image",
+      "primary_domain": "civitai.com",
+      "domains": [
+        "civitai.com"
+      ],
+      "priority_25": true,
+      "age_rating": "18+ (Unmoderated Model Checkpoints, LoRAs & Community Gallery)",
+      "web_no_app": true,
+      "bypass_risk": "Critical",
+      "ios_app_store": "Web-only platform (open generative AI model hub)",
+      "known_loopholes": [
+        "Because Civitai is categorized as a 'developer / AI art repository,' many default school and router filters fail to block it.",
+        "Hosts on-site image generation and realistic face/character LoRA models accessible directly in a browser.",
+        "Teens can access civitai.com over 5G mobile browsers if only home Wi-Fi is filtered."
+      ],
+      "parent_summary": "Civitai is the largest public repository for open-source AI image models, custom character LoRAs, and on-site image generation. While used by digital artists, its massive unmoderated gallery and realistic synthetic-portrait models make civitai.com a top priority for parents restricting teen access to generative image hubs.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/civitai/"
+    },
+    {
+      "slug": "midjourney",
+      "name": "Midjourney",
+      "category": "image",
+      "primary_domain": "midjourney.com",
+      "domains": [
+        "midjourney.com"
+      ],
+      "priority_25": false,
+      "age_rating": "13+ (Paid subscription; web studio + Discord bot)",
+      "web_no_app": true,
+      "bypass_risk": "Moderate",
+      "ios_app_store": "Web app (midjourney.com) + Discord server integration",
+      "known_loopholes": [
+        "Blocking midjourney.com stops the web studio, but teens can still generate images inside Discord if Discord is permitted.",
+        "Public showcase galleries on midjourney.com remain browseable in any browser."
+      ],
+      "parent_summary": "Midjourney is a leading generative AI image platform accessible through both midjourney.com and Discord servers. While it enforces stricter moderation than open model hubs, parents restricting synthetic image creation or unmonitored public art feeds block midjourney.com alongside Discord server controls.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/midjourney/"
+    },
+    {
+      "slug": "leonardo-ai",
+      "name": "Leonardo.ai",
+      "category": "image",
+      "primary_domain": "leonardo.ai",
+      "domains": [
+        "app.leonardo.ai",
+        "leonardo.ai"
+      ],
+      "priority_25": false,
+      "age_rating": "13+ / 18+ (Free daily generation tokens & community feed)",
+      "web_no_app": true,
+      "bypass_risk": "Moderate",
+      "ios_app_store": "Leonardo.Ai iOS/Android app + web studio at app.leonardo.ai",
+      "known_loopholes": [
+        "The live image generator runs on app.leonardo.ai \u2014 basic routers matching only www.leonardo.ai miss the studio subdomain.",
+        "Free daily token refills allow teens to generate synthetic images without a credit card."
+      ],
+      "parent_summary": "Leonardo.ai is a popular browser and mobile AI image generator offering free daily credits and a public community creation feed. Blocking both leonardo.ai and app.leonardo.ai prevents access to both the main site and the direct web studio.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/leonardo-ai/"
+    },
+    {
+      "slug": "ideogram",
+      "name": "Ideogram",
+      "category": "image",
+      "primary_domain": "ideogram.ai",
+      "domains": [
+        "ideogram.ai"
+      ],
+      "priority_25": false,
+      "age_rating": "13+ (Free browser-based AI image & typography generator)",
+      "web_no_app": true,
+      "bypass_risk": "Moderate",
+      "ios_app_store": "Ideogram mobile app + browser studio at ideogram.ai",
+      "known_loopholes": [
+        "Free tier requires only a Google sign-in inside a school Chromebook or phone browser.",
+        "Frequently used to generate realistic memes, fake posters, or text-heavy synthetic images."
+      ],
+      "parent_summary": "Ideogram is a fast, free-tier AI image generator widely known for rendering accurate text inside realistic synthetic visuals. Parents restricting generative image tools on teen browsers add ideogram.ai to their DNS and router denylist.",
+      "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/ideogram/"
+    }
+  ]
+}

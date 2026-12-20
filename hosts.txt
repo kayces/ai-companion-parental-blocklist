@@ -1,0 +1,66 @@
+# AI Companion & Unmoderated Chatbot Parental Blocklist
+# Updated: 2026-12-20 | Platforms: 35 | Verified domains: 61
+# Source & Interactive 5-Format Generator: https://kids-ai-blocker.web-tools-box.com/
+# License: MIT
+
+0.0.0.0 aidungeon.com
+0.0.0.0 anthropic.com
+0.0.0.0 app.leonardo.ai
+0.0.0.0 beta.character.ai
+0.0.0.0 beta.nomi.ai
+0.0.0.0 botify.ai
+0.0.0.0 c.ai
+0.0.0.0 candy.ai
+0.0.0.0 chai-ai.com
+0.0.0.0 chai-research.com
+0.0.0.0 chai.ml
+0.0.0.0 character.ai
+0.0.0.0 chat.deepseek.com
+0.0.0.0 chat.openai.com
+0.0.0.0 chatgpt.com
+0.0.0.0 chub.ai
+0.0.0.0 civitai.com
+0.0.0.0 claude.ai
+0.0.0.0 copilot.microsoft.com
+0.0.0.0 crushon.ai
+0.0.0.0 deepseek.com
+0.0.0.0 dippy.ai
+0.0.0.0 dopple.ai
+0.0.0.0 emochi.ai
+0.0.0.0 emochi.com
+0.0.0.0 flowgpt.com
+0.0.0.0 gemini.google.com
+0.0.0.0 grok.com
+0.0.0.0 ideogram.ai
+0.0.0.0 janitorai.com
+0.0.0.0 janitorai.io
+0.0.0.0 joyland.ai
+0.0.0.0 kindroid.ai
+0.0.0.0 kindroid.org
+0.0.0.0 leonardo.ai
+0.0.0.0 linke.ai
+0.0.0.0 linky.ai
+0.0.0.0 meta.ai
+0.0.0.0 midjourney.com
+0.0.0.0 moescape.ai
+0.0.0.0 my.replika.com
+0.0.0.0 nomi.ai
+0.0.0.0 novelai.net
+0.0.0.0 old.character.ai
+0.0.0.0 openai.com
+0.0.0.0 perplexity.ai
+0.0.0.0 play.aidungeon.com
+0.0.0.0 poe.com
+0.0.0.0 polyai.ai
+0.0.0.0 polybuzz.ai
+0.0.0.0 polybuzz.com
+0.0.0.0 replika.ai
+0.0.0.0 replika.com
+0.0.0.0 sakura.fm
+0.0.0.0 spicychat.ai
+0.0.0.0 talkie-ai.com
+0.0.0.0 talkielab.com
+0.0.0.0 venus.chub.ai
+0.0.0.0 web.chai-research.com
+0.0.0.0 x.ai
+0.0.0.0 yodayo.com
