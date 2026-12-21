@@ -1,6 +1,8 @@
 aidungeon.com
+aistudio.google.com
 anthropic.com
 app.leonardo.ai
+bard.google.com
 beta.character.ai
 beta.nomi.ai
 botify.ai

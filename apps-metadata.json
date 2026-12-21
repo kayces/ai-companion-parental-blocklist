@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "platform_count": 35,
-  "domain_count": 61,
+  "domain_count": 63,
   "homepage": "https://kids-ai-blocker.web-tools-box.com/",
   "platforms": [
     {
@@ -598,19 +598,22 @@
       "category": "homework",
       "primary_domain": "gemini.google.com",
       "domains": [
+        "aistudio.google.com",
+        "bard.google.com",
         "gemini.google.com"
       ],
       "priority_25": false,
-      "age_rating": "13+ (Family Link supervised options available)",
+      "age_rating": "13+ (Default under-13 rollout challenged in Dec 2026 FTC $1B COPPA settlement)",
       "web_no_app": true,
       "bypass_risk": "High",
-      "ios_app_store": "Google Gemini app + built into Android & Google Search",
+      "ios_app_store": "Google Gemini app + Workspace for Education & Google Search AI Overviews",
       "known_loopholes": [
-        "Blocking google.com breaks school classroom tools \u2014 you must target gemini.google.com specifically, NOT google.com!",
-        "On Android devices, Gemini can replace Google Assistant unless disabled inside Google Family Link.",
-        "Encrypted DNS (DoH) inside Chrome on Chromebooks can bypass home router blocks on gemini.google.com."
+        "Blocking google.com breaks Google Classroom, Docs, and Drive \u2014 you must block ONLY gemini.google.com, bard.google.com, and aistudio.google.com!",
+        "Biggest parent blind spot: even after school IT disables Gemini on a school Chromebook, kids switch to a personal Gmail account or 5G iPhone/Android after school.",
+        "Blocking gemini.google.com does not remove Google Search AI Overviews \u2014 request your district's Dec 2026 AI-free Search control in Google Admin Console or Family Link.",
+        "Encrypted Chrome Secure DNS (DoH) on school Chromebooks silently bypasses home router rules unless DoH endpoints (dns.google, cloudflare-dns.com) are blocked."
       ],
-      "parent_summary": "Google Gemini is tightly integrated into Android phones, Chrome, and Google accounts. The critical networking rule for parents is precision: block ONLY gemini.google.com\u2014never google.com\u2014so Google Docs, Classroom, and Gmail continue working normally for schoolwork.",
+      "parent_summary": "Google Gemini sits at the center of the late-2026 K-12 classroom AI controversy: roughly 80% of U.S. classrooms (35M+ students; 150M+ worldwide) use Chromebooks and Google Workspace for Education. Following November\u2013December 2026 parent lawsuits (including an eight-state federal class action in Marshall, Texas) and Google's historic $1 billion FTC COPPA settlement on December 16, 2026, schools and parents are gaining dedicated toggles to turn off Gemini and Search AI Overviews\u2014yet blocking ONLY gemini.google.com, bard.google.com, and aistudio.google.com at home (never google.com) plus guarding 5G phones remains essential.",
       "guide_url": "https://kids-ai-blocker.web-tools-box.com/block/gemini/"
     },
     {
