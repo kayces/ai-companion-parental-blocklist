@@ -93,4 +93,4 @@ This repository contains strictly technical domain lists and family digital-well
 
 ## License
 
-MIT License. Last synced: `2026-12-22`.
+MIT License. Last synced: `2026-12-25`.

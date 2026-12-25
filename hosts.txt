@@ -1,5 +1,5 @@
 # AI Companion & Unmoderated Chatbot Parental Blocklist
-# Updated: 2026-12-22 | Platforms: 35 | Verified domains: 63
+# Updated: 2026-12-25 | Platforms: 35 | Verified domains: 63
 # Source & Interactive 5-Format Generator: https://kids-ai-blocker.web-tools-box.com/
 # License: MIT
 
